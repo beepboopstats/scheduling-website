@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -104,7 +104,9 @@ window.document.addEventListener("DOMContentLoaded", function () {
           hideBackToTop();
         } else if (
           window.innerHeight + currentScrollTop >=
-          document.body.offsetHeight
+          // 1px tolerance: sub-pixel scroll positions (e.g. Firefox) can
+          // stop a fraction short of the document height at the bottom
+          document.documentElement.scrollHeight - 1
         ) {
           showBackToTop();
         }
@@ -4278,7 +4280,7 @@ vertical-align: -.125em;
   </blockquote>
   <!-- End Loop -->
 </div>
-<script>/*1797770834,,JIT Construction: v1060078256,en_US*/
+<script>/*1797868904,,JIT Construction: v1060181872,en_US*/
 
 /**
  * Copyright (c) 2017-present, Facebook, Inc. All rights reserved.
